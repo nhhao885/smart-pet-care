@@ -1,6 +1,6 @@
 # 🐾 SmartPetCare
 
-[![Flutter CI](https://github.com/nhhao885/Smart-Pet-Care/actions/workflows/ci.yml/badge.svg)](https://github.com/nhhao885/Smart-Pet-Care/actions/workflows/ci.yml)
+[![Flutter CI](https://github.com/nhhao885/smart-pet-care/actions/workflows/ci.yml/badge.svg)](https://github.com/nhhao885/smart-pet-care/actions/workflows/ci.yml)
 ![Flutter](https://img.shields.io/badge/Flutter-3.44%2B-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3.12%2B-0175C2?logo=dart&logoColor=white)
 ![Riverpod](https://img.shields.io/badge/State-Riverpod%203-00B4AB)
@@ -129,8 +129,8 @@ All collections are protected in [firestore.rules](firestore.rules) with strict 
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone https://github.com/nhhao885/Smart-Pet-Care.git
-cd Smart-Pet-Care
+git clone https://github.com/nhhao885/smart-pet-care.git
+cd smart-pet-care
 flutter pub get
 ```
 
